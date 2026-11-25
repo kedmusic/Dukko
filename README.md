@@ -1,6 +1,8 @@
 <div align="center">
 
-# ![Dukko Logo](assets/branding/logo.png) Dukko
+<h1>
+  <img src="assets/branding/logo.png" alt="Dukko Logo" width="50" height="50"> Dukko
+</h1>
 
 ### *Smart Offline-First Kirana & Grocery Shop Management App*
 
