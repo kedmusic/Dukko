@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛒 Dukko
+# ![Dukko Logo](assets/branding/logo.png) Dukko
 
 ### *Smart Offline-First Kirana & Grocery Shop Management App*
 
