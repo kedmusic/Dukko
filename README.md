@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1>
-  <img src="assets/branding/logo.png" alt="Dukko Logo" width="50" height="50"> Dukko
+  <img src="assets/branding/logo.png" alt="Dukko Logo" width="50" height="50" align="absmiddle"> Dukko
 </h1>
 
 ### *Smart Offline-First Kirana & Grocery Shop Management App*
